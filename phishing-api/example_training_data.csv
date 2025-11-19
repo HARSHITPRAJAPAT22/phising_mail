@@ -1,0 +1,21 @@
+subject,from,to,date,body,snippet,label
+Verify Your Account Now,support@paypa1-secure.com,user@example.com,2025-11-18T10:00:00,<html>Dear user click http://paypa1-secure.com/verify to verify your account immediately.</html>,Dear user click to verify,phish
+Your Amazon Order Confirmation,orders@amazon.com,user@example.com,2025-11-18T09:30:00,Thank you for your order. Your package will arrive tomorrow.,Thank you for your order,safe
+Weekly Newsletter,newsletter@company.com,user@example.com,2025-11-17T08:00:00,Here are this week's updates from our team.,Weekly updates,safe
+URGENT: Account Suspended,security@bank-verify.net,user@example.com,2025-11-18T11:00:00,<html>Your account has been SUSPENDED. Click HERE to restore: http://bank-verify.net/restore</html>,Account suspended click here,phish
+Meeting Tomorrow at 3pm,colleague@company.com,user@example.com,2025-11-18T14:00:00,Hi let's meet tomorrow at 3pm in conference room B.,Meeting tomorrow 3pm,safe
+YOU WON A PRIZE!!!,winner@prize-claim.biz,user@example.com,2025-11-18T12:00:00,<html>CONGRATULATIONS!!! You won $10000!!! Click http://prize-claim.biz/claim NOW!!!</html>,Congratulations you won,phish
+Project Update,manager@company.com,user@example.com,2025-11-17T16:00:00,Here's the latest update on the project timeline.,Project update,safe
+Confirm Your Password,noreply@service-update.tk,user@example.com,2025-11-18T13:00:00,<html>We detected unusual activity. Confirm your password at http://service-update.tk/login</html>,Detected unusual activity,suspicious
+Monthly Report,analytics@company.com,user@example.com,2025-11-16T10:00:00,Your monthly analytics report is attached.,Monthly report attached,safe
+Update Payment Information,billing@company-billing.xyz,user@example.com,2025-11-18T15:00:00,<html>Your payment method expired. Update it here: http://company-billing.xyz/update urgently!</html>,Payment method expired update,suspicious
+Team Lunch Friday,team@company.com,user@example.com,2025-11-17T12:00:00,Let's have team lunch this Friday at noon.,Team lunch Friday,safe
+Security Alert: New Login,security@legitimate-bank.com,user@example.com,2025-11-18T09:00:00,We detected a new login from New York. If this wasn't you reply to this email.,New login detected,safe
+ACTION REQUIRED: Verify Identity,verify@secure-identity.ru,user@example.com,2025-11-18T16:00:00,<html>ACTION REQUIRED!!! Verify your identity NOW at http://secure-identity.ru/verify or account will be CLOSED!!!</html>,Action required verify identity,phish
+Code Review Request,developer@company.com,user@example.com,2025-11-17T15:00:00,Can you review my pull request when you get a chance?,Code review request,safe
+Your Invoice is Ready,invoices@vendor.com,user@example.com,2025-11-16T14:00:00,Your invoice for this month is ready for download.,Invoice ready,safe
+Unusual Activity Detected,alert@bank-security.co,user@example.com,2025-11-18T17:00:00,<html>We detected UNUSUAL activity on your account! Click http://bank-security.co/secure to secure your account!</html>,Unusual activity detected,suspicious
+Conference Call Notes,assistant@company.com,user@example.com,2025-11-17T17:00:00,Here are the notes from today's conference call.,Conference call notes,safe
+Confirm Your Email Address,admin@new-service.info,user@example.com,2025-11-18T08:00:00,Please confirm your email address by clicking this link: http://new-service.info/confirm,Confirm email address,suspicious
+Quarterly Results,ceo@company.com,user@example.com,2025-11-15T09:00:00,I'm pleased to share our quarterly results with the team.,Quarterly results,safe
+FINAL NOTICE: Account Closure,urgent@account-services.tk,user@example.com,2025-11-18T18:00:00,<html><strong>FINAL NOTICE!!!</strong> Your account will be CLOSED in 24 hours! Click http://account-services.tk/prevent immediately!!!</html>,Final notice account closure,phish
